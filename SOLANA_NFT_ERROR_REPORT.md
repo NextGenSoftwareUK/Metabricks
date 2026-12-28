@@ -73,7 +73,7 @@ paymentTxHash: '[object Object]'
 ### **Priority 1: Fix Authentication**
 1. **Check OASIS API Status**: Verify `https://localhost:5002` is running
 2. **Restart OASIS API**: Ensure it's accessible
-3. **Verify Credentials**: Confirm `metabricks_admin` / `Uppermall1!` are correct
+3. **Verify Credentials**: Confirm `metabricks_admin` / `<SITE_AVATAR_PASSWORD>` are correct
 
 ### **Priority 2: Fix Solana Request Format**
 1. **Remove Invalid Fields**: Remove `OnChainProvider`, `NFTStandardType`, etc.

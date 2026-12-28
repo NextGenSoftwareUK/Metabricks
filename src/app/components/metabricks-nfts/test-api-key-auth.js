@@ -2,7 +2,7 @@ const https = require('https');
 
 // Test with API key + secret (alternative to JWT)
 const API_KEY = '3e5fb97332d629f94989';
-const SECRET_KEY = '1ddb40666bc3eba58924b92094f85fac46ab58d3fba56f0a4e17e192dc7393b7';
+const SECRET_KEY = (process.env.PINATA_SECRET_KEY || (() => { throw new Error('Set PINATA_SECRET_KEY'); })());
 
 // Test metadata upload using API key + secret
 async function testApiKeyAuth() {

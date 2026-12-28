@@ -18,7 +18,7 @@ const OASIS_CONFIG = {
   SITE_AVATAR: {
     username: 'metabricks_admin',
     email: 'max.gershfield1@gmail.com',
-    password: 'Uppermall1!', // Correct password
+    password: (process.env.SITE_AVATAR_PASSWORD || (() => { throw new Error('Set SITE_AVATAR_PASSWORD'); })()), // Correct password
     firstName: 'Max',
     lastName: 'Gershfield',
     description: 'MetaBricks admin avatar for NFT minting operations'

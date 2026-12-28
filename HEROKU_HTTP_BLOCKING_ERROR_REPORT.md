@@ -60,7 +60,7 @@ curl https://metabricks-backend-api-66e7d2abb038.herokuapp.com/test-http-connect
 # HTTP version (works locally, fails on Heroku)
 curl -X POST http://oasisweb4.one/api/avatar/authenticate \
   -H "Content-Type: application/json" \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+  -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
 
 # HTTPS version (doesn't exist)
 curl -X POST https://oasisweb4.one/api/avatar/authenticate
@@ -81,7 +81,7 @@ curl -X POST https://oasisweb4.one/api/avatar/authenticate
 // OASIS API Configuration
 const OASIS_API_URL = process.env.OASIS_API_URL || 'http://oasisweb4.one';
 const SITE_AVATAR_USERNAME = process.env.SITE_AVATAR_USERNAME || 'metabricks_admin';
-const SITE_AVATAR_PASSWORD = process.env.SITE_AVATAR_PASSWORD || 'Uppermall1!';
+const SITE_AVATAR_PASSWORD = process.env.SITE_AVATAR_PASSWORD || '<SITE_AVATAR_PASSWORD>';
 const SITE_AVATAR_ID = '89d907a8-5859-4171-b6c5-621bfe96930d';
 ```
 
@@ -130,7 +130,7 @@ const oasisRequest = {
 ### **Authentication Requirements**
 - **Endpoint**: `http://oasisweb4.one/api/avatar/authenticate`
 - **Method**: POST
-- **Body**: `{"username":"metabricks_admin","password":"Uppermall1!"}`
+- **Body**: `{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}`
 - **Response**: JWT token for subsequent requests
 
 ---

@@ -40,7 +40,7 @@ timer(0, 10 * 60 * 1000).pipe(
 ```typescript
 private readonly CREDENTIALS: AuthCredentials = {
   username: 'metabricks_admin',
-  password: 'Uppermall1!'
+  password: '<SITE_AVATAR_PASSWORD>'
 };
 ```
 
@@ -48,7 +48,7 @@ private readonly CREDENTIALS: AuthCredentials = {
 ```typescript
 private readonly CREDENTIALS: AuthCredentials = {
   username: process.env['OASIS_USERNAME'] || 'metabricks_admin',
-  password: process.env['OASIS_PASSWORD'] || 'Uppermall1!'
+  password: process.env['OASIS_PASSWORD'] || '<SITE_AVATAR_PASSWORD>'
 };
 ```
 

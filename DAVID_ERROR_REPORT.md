@@ -19,7 +19,7 @@
 
 ### 2. **OASIS API Authentication** ✅
 - **Endpoint**: `/api/avatar/authenticate`
-- **Credentials**: `metabricks_admin` / `Uppermall1!`
+- **Credentials**: `metabricks_admin` / `<SITE_AVATAR_PASSWORD>`
 - **Status**: Working perfectly
 - **JWT Token Generation**: Successful
 
@@ -65,7 +65,7 @@
 
 ### Working Solana Minting Command
 ```bash
-TOKEN=$(curl -s http://44.202.138.7:8080/api/avatar/authenticate -H "Content-Type: application/json" -d '{"username":"metabricks_admin","password":"Uppermall1!"}' | grep -o '"jwtToken":"[^"]*"' | head -1 | cut -d'"' -f4)
+TOKEN=$(curl -s http://44.202.138.7:8080/api/avatar/authenticate -H "Content-Type: application/json" -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}' | grep -o '"jwtToken":"[^"]*"' | head -1 | cut -d'"' -f4)
 
 curl -s http://44.202.138.7:8080/api/Solana/Mint \
   -H "Content-Type: application/json" \

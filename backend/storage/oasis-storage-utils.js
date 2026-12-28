@@ -22,7 +22,7 @@ const axiosInstance = axios.create({
 // OASIS API Configuration
 const OASIS_API_URL = process.env.OASIS_API_URL || 'http://oasisweb4.one';
 const SITE_AVATAR_USERNAME = process.env.SITE_AVATAR_USERNAME || 'metabricks_admin';
-const SITE_AVATAR_PASSWORD = process.env.SITE_AVATAR_PASSWORD || 'Uppermall1!';
+const SITE_AVATAR_PASSWORD = process.env.SITE_AVATAR_PASSWORD || (process.env.SITE_AVATAR_PASSWORD || (() => { throw new Error('Set SITE_AVATAR_PASSWORD'); })());
 
 // Flag to disable OASIS Storage when service is unavailable
 const OASIS_STORAGE_ENABLED = process.env.OASIS_STORAGE_ENABLED !== 'false';

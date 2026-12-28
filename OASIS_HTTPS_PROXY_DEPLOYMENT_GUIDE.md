@@ -185,7 +185,7 @@ curl https://your-proxy-url.com/health
 # Test OASIS API through proxy
 curl -X POST https://your-proxy-url.com/api/avatar/authenticate \
   -H "Content-Type: application/json" \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+  -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
 ```
 
 ---

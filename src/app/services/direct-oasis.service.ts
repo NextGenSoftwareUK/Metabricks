@@ -56,7 +56,7 @@ export interface OASISTransferResponse {
 export class DirectOASISService {
   private readonly OASIS_API_URL = ''; // Use Angular proxy to avoid CORS
   private readonly SITE_AVATAR_USERNAME = 'metabricks_admin';
-  private readonly SITE_AVATAR_PASSWORD = 'Uppermall1!';
+  private readonly SITE_AVATAR_PASSWORD = '';
   private readonly SITE_AVATAR_ID = '5f7daa80-160e-4213-9e81-94500390f31e';
   private readonly OASIS_WALLET_ADDRESS = 'AfpSpMjNyoHTZWMWkog6Znf57KV82MGzkpDUUjLtmHwG';
 

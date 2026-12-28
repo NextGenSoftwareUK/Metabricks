@@ -23,7 +23,7 @@ export class AuthManagerService {
   private readonly API_BASE_URL = 'https://localhost:5002';
   private readonly CREDENTIALS: AuthCredentials = {
     username: 'metabricks_admin',
-    password: 'Uppermall1!'
+    password: ''
   };
 
   private currentTokenSubject = new BehaviorSubject<string>('');

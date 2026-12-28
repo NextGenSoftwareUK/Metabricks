@@ -20,7 +20,7 @@ Create a `.env` file (or use the default values in `config.js`):
 PORT=3001
 OASIS_API_URL=http://oasisweb4.one
 SITE_AVATAR_USERNAME=metabricks_admin
-SITE_AVATAR_PASSWORD=Uppermall1!
+SITE_AVATAR_PASSWORD=<SITE_AVATAR_PASSWORD>
 ```
 
 ### Running the Server
@@ -69,7 +69,7 @@ sequenceDiagram
 ### Current Authentication Status
 
 **✅ WORKING**: Authentication system is fully operational
-- **Site Avatar**: `metabricks_admin` / `Uppermall1!`
+- **Site Avatar**: `metabricks_admin` / `<SITE_AVATAR_PASSWORD>`
 - **Token Management**: Automatic refresh implemented
 - **SSL Issues**: Resolved with `rejectUnauthorized: false`
 - **Fallback Method**: Curl-based authentication as backup

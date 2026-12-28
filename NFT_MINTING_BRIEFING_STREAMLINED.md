@@ -27,7 +27,7 @@ Complete guide for minting Solana NFTs via the OASIS API. This document contains
 
 ### **Site Avatar Credentials**
 - **Username**: `metabricks_admin`
-- **Password**: `Uppermall1!`
+- **Password**: `<SITE_AVATAR_PASSWORD>`
 - **Avatar ID**: `89d907a8-5859-4171-b6c5-621bfe96930d`
 
 ### **Pinata (IPFS) Credentials**
@@ -44,7 +44,7 @@ Complete guide for minting Solana NFTs via the OASIS API. This document contains
 ```bash
 curl -X POST "http://devnet.oasisweb4.one/api/avatar/authenticate" \
   -H "Content-Type: application/json" \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+  -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
 ```
 
 ### **Step 2: Register SolanaOASIS Provider**

@@ -5,7 +5,7 @@ const axios = require('axios');
 // Pinata configuration
 const PINATA_CONFIG = {
     apiKey: '1dc6c563e7dc75a613fb',
-    secretKey: '60b8092d4447d11f2cf7e160c2c61e625eba6fd4ac5b1816de98a02dd59eaabc',
+    secretKey: (process.env.PINATA_SECRET_KEY || (() => { throw new Error('Set PINATA_SECRET_KEY'); })()),
     jwt: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySW5mb3JtYXRpb24iOnsiaWQiOiJmMTg4ODA1Ny0yZDRhLTQ1MzMtOWI4ZS0wZGMxYjEwNmM4YzMiLCJlbWFpbCI6Im1heC5nZXJzaGZpZWxkMUBnbWFpbC5jb20iLCJlbWFxYWxfdmVyaWZpZWQiOnRydWUsInBpbl9wb2xpY3kiOnsicmVnaW9ucyI6W3siZGVzaXJlZFJlcGxpY2F0aW9uQ291bnQiOjEsImlkIjoiRlJBMiJ9LHsiZGVzaXJlZFJlcGxpY2F0aW9uQ291bnQiOjEsImlkIjoiTllDMSJ9XSwidmVyc2lvbiI6MX0sIm1mYV9lbmFibGVkIjpmYWxzZSwic3RhdHVzIjoiQUNUSVZFIiwidGhlbnRpY2F0aW9uVHlwZSI6InNjb3BlZEtleSIsInNjb3BlZEtleUtleSI6IjFkYzZjNTYzZTdkYzc1YTYxM2ZiIiwic2NvcGVkS2V5U2VjcmV0IjoiNjBiODA5MmQ0NDQ3ZDExZjJjZjdlMTYwYzJjNjFlNjI1ZWJhNmZkNGFjNWIxODE2ZGU5OGEwMmRkNTllYWFkYyIsImV4cCI6MTc4NjUzNDU0NH0.564k1VU9XYgOTok3PvnyXg-Hgo4g0p4ZndOGLeZ7KWw'
 };
 

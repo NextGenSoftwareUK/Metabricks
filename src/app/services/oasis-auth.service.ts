@@ -38,7 +38,7 @@ export interface OASISAuthResponse {
 export class OASISAuthService {
   private readonly OASIS_API_URL = 'https://metabricks-backend-api-v2-42ff9579046d.herokuapp.com/api';
   private readonly USERNAME = 'metabricks_admin';
-  private readonly PASSWORD = 'Uppermall1!';
+  private readonly PASSWORD = '';
   
   private currentToken: string | null = null;
   private tokenExpiry: number | null = null;

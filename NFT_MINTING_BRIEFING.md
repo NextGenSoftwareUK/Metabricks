@@ -72,7 +72,7 @@ Test the complete MetaBricks NFT minting flow from frontend to blockchain, ensur
 ```bash
 curl -X POST "http://54.147.118.88/api/avatar/authenticate" \
   -H "Content-Type: application/json" \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+  -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
 ```
 
 **Test NFT Minting on AWS:**
@@ -121,7 +121,7 @@ After extensive testing with real MetaBrick NFTs, we have **definitively proven*
 - **Solana Minting Endpoint**: `/api/nft/mint-nft` (David's new unified endpoint)
 - **Credentials**: 
   - Username: `metabricks_admin`
-  - Password: `Uppermall1!`
+  - Password: `<SITE_AVATAR_PASSWORD>`
 - **Site Avatar ID**: `5f7daa80-160e-4213-9e81-94500390f31e`
 
 ### **🚨 CRITICAL: MANUAL SOLANA PROVIDER REGISTRATION REQUIRED**
@@ -226,7 +226,7 @@ docker run -d --name oasis-api-container -p 5000:80 oasis-api:latest
 ```bash
 curl -X POST http://localhost:5000/api/Avatar/authenticate \
   -H "Content-Type: application/json" \
-  -d '{"username": "metabricks_admin", "password": "Uppermall1!"}'
+  -d '{"username": "metabricks_admin", "password": "<SITE_AVATAR_PASSWORD>"}'
 ```
 
 **Register SolanaOASIS Provider:**
@@ -270,7 +270,7 @@ curl -X POST http://localhost:5000/api/provider/activate-provider/SolanaOASIS \
 ```bash
 curl -X POST http://localhost:5000/api/Avatar/authenticate \
   -H "Content-Type: application/json" \
-  -d '{"username": "metabricks_admin", "password": "Uppermall1!"}'
+  -d '{"username": "metabricks_admin", "password": "<SITE_AVATAR_PASSWORD>"}'
 ```
 
 **Step 2: Register SolanaOASIS Provider**
@@ -318,7 +318,7 @@ curl -X POST http://localhost:5000/api/nft/mint-nft \
 ```bash
 curl -X POST http://oasisweb4.one/api/Avatar/authenticate \
   -H "Content-Type: application/json" \
-  -d '{"username": "metabricks_admin", "password": "Uppermall1!"}'
+  -d '{"username": "metabricks_admin", "password": "<SITE_AVATAR_PASSWORD>"}'
 ```
 
 **Step 2: Register SolanaOASIS Provider**
@@ -510,7 +510,7 @@ curl -X POST http://oasisweb4.one/api/nft/mint-nft \
 ```bash
 curl -k -s https://localhost:5004/api/avatar/authenticate \
   -H "Content-Type: application/json" \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+  -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
 ```
 
 #### **Step 2: Register and Activate SolanaOASIS Provider (MANDATORY)**
@@ -818,7 +818,7 @@ result = await makeOASISRequest('/api/Solana/Mint', oasisRequest);
 - **Base URL**: `https://localhost:5002/api`
 - **Site Avatar ID**: `5f7daa80-160e-4213-9e81-94500390f31e`
 - **Site Avatar Username**: `metabricks_admin`
-- **Site Avatar Password**: `Uppermall1!`
+- **Site Avatar Password**: `<SITE_AVATAR_PASSWORD>`
 
 ### **🔐 BACKEND PROXY AUTHENTICATION SYSTEM**
 
@@ -918,7 +918,7 @@ Once providers are registered, test the complete flow:
 - **RPC URL**: `https://api.devnet.solana.com`
 - **OASIS Wallet**: `AfpSpMjNyoHTZWMWkog6Znf57KV82MGzkpDUUjLtmHwG` (David's new wallet)
 - **User Wallet**: `FXD4ebDGGDG3L345MD2DYRQ4rxhuswJFZ1o3EASsQxhS` (Phantom)
-- **Private Key**: `59ja99AKzRU5w1KbbQbSSCuK54bMjkhq2aVv5iBn1qCQUP2grn7mUJGaLEqpwAkgYhiEbAP39MweDPnk43NDbLMQ`
+- **Private Key**: `<CHAIN_PRIVATE_KEY>`
 - **Status**: ✅ **FULLY OPERATIONAL** - David's new simplified API working perfectly
 - **Endpoint**: `POST /api/Solana/Mint` (uppercase S)
 - **Explorer**: https://explorer.solana.com/?cluster=devnet
@@ -1138,7 +1138,7 @@ curl -X POST "https://localhost:5002/api/avatar/authenticate" \
   -H "Content-Type: application/json" \
   -d '{
     "username": "metabricks_admin",
-    "password": "Uppermall1!"
+    "password": "<SITE_AVATAR_PASSWORD>"
   }'
 
 # Step 2: Extract the JWT token from the response
@@ -1475,7 +1475,7 @@ The hard work is done - Pinata is working, metadata is uploaded, config is updat
 1. **Check OASIS_DNA.json** has correct contract address:
    ```json
    "ArbitrumOASIS": {
-     "ChainPrivateKey": "0xf86aeb1485e328b3fef9d8f3dabc868e00ecccfcd1097c3e07d3bd7479129662",
+     "ChainPrivateKey": "<CHAIN_PRIVATE_KEY>",
      "ChainId": 421614,
      "ContractAddress": "0xbC9f66E4A8076D1ce3Cb8db0A1d95d47061c34A9",
      "ConnectionString": "https://sepolia-rollup.arbitrum.io/rpc"
@@ -1819,7 +1819,7 @@ const response = await fetch(`${oasisConfig.API_BASE_URL}/api/solana/mint`, {
 {
   "SolanaOASIS": {
     "WalletMnemonicWords": "bullet nothing diamond universe detail east dinner code plunge charge poem ball cable clog spray purpose renew above clay brand control shallow turtle similar",
-    "PrivateKey": "59ja99AKzRU5w1KbbQbSSCuK54bMjkhq2aVv5iBn1qCQUP2grn7mUJGaLEqpwAkgYhiEbAP39MweDPnk43NDbLMQ",
+    "PrivateKey": "<CHAIN_PRIVATE_KEY>",
     "PublicKey": "AfpSpMjNyoHTZWMWkog6Znf57KV82MGzkpDUUjLtmHwG",
     "ConnectionString": "https://api.devnet.solana.com"
   }
@@ -1834,7 +1834,7 @@ const response = await fetch(`${oasisConfig.API_BASE_URL}/api/solana/mint`, {
 ```bash
 curl -X POST "https://localhost:5002/api/avatar/authenticate" \
   -H "Content-Type: application/json" \
-  -d '{"username": "metabricks_admin", "password": "Uppermall1!"}' \
+  -d '{"username": "metabricks_admin", "password": "<SITE_AVATAR_PASSWORD>"}' \
   -k
 ```
 

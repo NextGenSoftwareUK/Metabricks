@@ -13,7 +13,7 @@ const { URL } = require('url');
 // Configuration
 const OASIS_API_URL = 'https://localhost:5002';
 const SITE_AVATAR_USERNAME = 'metabricks_admin';
-const SITE_AVATAR_PASSWORD = 'Uppermall1!';
+const SITE_AVATAR_PASSWORD = (process.env.SITE_AVATAR_PASSWORD || (() => { throw new Error('Set SITE_AVATAR_PASSWORD'); })());
 const SITE_AVATAR_ID = '5f7daa80-160e-4213-9e81-94500390f31e';
 const OASIS_WALLET_ADDRESS = 'AfpSpMjNyoHTZWMWkog6Znf57KV82MGzkpDUUjLtmHwG';
 const TEST_WALLET_ADDRESS = '5asLfkbBXe3N8sJ8JQfRuSGxUJHhMGjnY2hRyqcJSuaW';

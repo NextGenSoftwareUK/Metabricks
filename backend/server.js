@@ -113,7 +113,7 @@ app.use(express.json());
 // OASIS API Configuration
 const OASIS_API_URL = process.env.OASIS_API_URL || CURRENT_CONFIG.oasis.apiBaseUrl;
 const SITE_AVATAR_USERNAME = process.env.SITE_AVATAR_USERNAME || 'metabricks_admin';
-const SITE_AVATAR_PASSWORD = process.env.SITE_AVATAR_PASSWORD || 'Uppermall1!';
+const SITE_AVATAR_PASSWORD = process.env.SITE_AVATAR_PASSWORD || (process.env.SITE_AVATAR_PASSWORD || (() => { throw new Error('Set SITE_AVATAR_PASSWORD'); })());
 const SITE_AVATAR_ID = CURRENT_CONFIG.oasis.siteAvatarId;
 
 // Add security headers for Phantom wallet compatibility

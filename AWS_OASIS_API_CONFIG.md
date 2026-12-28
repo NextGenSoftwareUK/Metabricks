@@ -6,7 +6,7 @@
 
 ## Authentication Credentials
 - **Username**: `metabricks_admin`
-- **Password**: `Uppermall1!`
+- **Password**: `<SITE_AVATAR_PASSWORD>`
 
 ## Response Structure
 The API returns a nested JWT token structure:
@@ -31,7 +31,7 @@ The API returns a nested JWT token structure:
 ```bash
 curl -X POST http://44.202.138.7:8080/api/avatar/authenticate \
   -H "Content-Type: application/json" \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+  -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
 ```
 
 ## Status

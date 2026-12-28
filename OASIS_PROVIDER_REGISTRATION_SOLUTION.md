@@ -55,7 +55,7 @@ This document provides the **EXACT solution** for OASIS provider registration th
 {
   "StorageProviders": {
     "ArbitrumOASIS": {
-      "ChainPrivateKey": "0xf86aeb1485e328b3fef9d8f3dabc868e00ecccfcd1097c3e07d3bd7479129662",
+      "ChainPrivateKey": "<CHAIN_PRIVATE_KEY>",
       "ChainId": 421614,
       "ContractAddress": "0xbC9f66E4A8076D1ce3Cb8db0A1d95d47061c34A9",
       "ConnectionString": "https://sepolia-rollup.arbitrum.io/rpc"
@@ -195,7 +195,7 @@ curl -X GET "https://localhost:5002/api/provider/get-all-registered-providers" \
 3. **Add ArbitrumOASIS Configuration:**
 ```json
 "ArbitrumOASIS": {
-  "ChainPrivateKey": "0xf86aeb1485e328b3fef9d8f3dabc868e00ecccfcd1097c3e07d3bd7479129662",
+  "ChainPrivateKey": "<CHAIN_PRIVATE_KEY>",
   "ChainId": 421614,
   "ContractAddress": "0xbC9f66E4A8076D1ce3Cb8db0A1d95d47061c34A9",
   "ConnectionString": "https://sepolia-rollup.arbitrum.io/rpc"
@@ -231,7 +231,7 @@ curl -k https://localhost:5002/swagger
 ```bash
 curl -X POST "https://localhost:5002/api/avatar/authenticate" \
   -H "Content-Type: application/json" \
-  -d '{"username": "metabricks_admin", "password": "Uppermall1!"}' \
+  -d '{"username": "metabricks_admin", "password": "<SITE_AVATAR_PASSWORD>"}' \
   -k
 ```
 
